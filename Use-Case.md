@@ -5,5 +5,6 @@
 ![Wireframe](https://github.com/davidfrorup/Studieteknik/assets/7168923/00c4bd99-f1b9-4355-8c73-9e420a7a60a3)
 
 # 3: Mockup 
-![Mockup]()
+![Mockup](https://github.com/davidfrorup/Studieteknik/assets/7168923/36a29068-f034-482d-9e5d-aa434bd3bbef)
+
 
