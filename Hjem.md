@@ -1,0 +1,1 @@
+Velkommen til Studieteknik wiki!
