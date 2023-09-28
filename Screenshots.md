@@ -1,4 +1,4 @@
-# 1: (![image](https://github.com/davidfrorup/Studieteknik/assets/7168923/780c8c48-8205-4904-ae74-9db50b6fa491)
+# 1: ![image](https://github.com/davidfrorup/Studieteknik/assets/7168923/780c8c48-8205-4904-ae74-9db50b6fa491)
 
 # 2: ![image](https://github.com/davidfrorup/Studieteknik/assets/7168923/f1c536cc-c1c0-499d-a1ac-894b36dd82e5)
 
