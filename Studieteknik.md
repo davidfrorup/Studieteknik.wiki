@@ -10,3 +10,11 @@
 6. [Opgave 6](https://github.com/davidfrorup/Studieteknik/assets/7168923/571d4a6c-6a8e-4a5a-a2fa-7be0700688b2)
 7. [Opgave 7](https://github.com/davidfrorup/Studieteknik/assets/7168923/7c71fadb-b0c8-4e2d-af40-e6a6e722bcbf)
 8. [Opgave 8](https://github.com/davidfrorup/Studieteknik/assets/7168923/89637721-e622-4b1c-bcfd-e11c954764aa)
+
+# USE CASE 
+
+### 1: Diagram
+[Diagram](https://github.com/davidfrorup/Studieteknik/assets/7168923/5b1380bd-9d79-483d-b642-a5bc528bae1b)
+
+### 2: Use Case
+[Use Case](https://github.com/davidfrorup/Studieteknik/assets/7168923/00c4bd99-f1b9-4355-8c73-9e420a7a60a3)
