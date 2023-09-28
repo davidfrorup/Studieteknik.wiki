@@ -18,3 +18,6 @@
 
 ### 2: Use Case
 ![Use Case](https://github.com/davidfrorup/Studieteknik/assets/7168923/00c4bd99-f1b9-4355-8c73-9e420a7a60a3)
+
+### 3: Mockup
+![mockup](https://github.com/davidfrorup/Studieteknik/assets/7168923/cc06b9c2-ac32-4c42-b1dd-02524a4e62df)
