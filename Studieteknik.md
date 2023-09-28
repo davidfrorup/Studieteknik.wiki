@@ -1,5 +1,3 @@
-lort og pis i en pøl :)
-
 #  [Se Målpind](https://github.com/davidfrorup/Studieteknik/wiki/M%C3%A5lpind)
 
 ### [Markdown Tutorial](https://www.markdowntutorial.com/lesson/1/)
